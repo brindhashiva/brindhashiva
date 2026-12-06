@@ -1,208 +1,238 @@
-&#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=230&color=0:090014,50:180B38,100:001F3F&text=BRINDHA%20S&fontColor=00E5FF&fontSize=55&fontAlignY=45&animation=fadeIn&desc=GENAI%20DEVELOPER%20%7C%20PYTHON%20%7C%20LLM%20WORKFLOWS&descAlignY=65&descSize=15](https://capsule-render.vercel.app/api?type=venom\&height=230\&color=0:090014,50:180B38,100:001F3F\&text=BRINDHA%20S\&fontColor=00E5FF\&fontSize=55\&fontAlignY=45\&animation=fadeIn\&desc=GENAI%20DEVELOPER%20%7C%20PYTHON%20%7C%20LLM%20WORKFLOWS\&descAlignY=65\&descSize=15)" width="100%"/>
+<!-- ===================== ANIMATED HEADER ===================== -->
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=750&lines=Building+LLM+Applications;Exploring+Agentic+AI+%26+RAG;Python+%7C+FastAPI+%7C+LangGraph;Turning+Ideas+Into+Intelligent+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&duration=2500\&pause=900\&color=00E5FF\&center=true\&vCenter=true\&width=750\&lines=Building+LLM+Applications;Exploring+Agentic+AI+%26+RAG;Python+%7C+FastAPI+%7C+LangGraph;Turning+Ideas+Into+Intelligent+Solutions)"/>
+<div align="center">
 
-\<a href="[https://github.com/brindhashiva](https://github.com/brindhashiva)">
-\<img src="[https://img.shields.io/badge/GitHub-brindhashiva-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-brindhashiva-181717?style=for-the-badge\&logo=github)"/>
-\</a>
-\<a href="[https://linkedin.com/in/brindha-shiva](https://linkedin.com/in/brindha-shiva)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/>
-\</a>
-\<a href="[https://brindhashiva.github.io](https://brindhashiva.github.io)">
-\<img src="[https://img.shields.io/badge/Portfolio-Visit-7B2FFF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-7B2FFF?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
-\</a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:050014,35:160B35,70:09203F,100:050014&text=BRINDHA%20S&fontColor=00F5FF&fontSize=65&fontAlignY=42&animation=fadeIn&stroke=00F5FF&strokeWidth=1&desc=BUILDING%20INTELLIGENT%20SYSTEMS&descSize=16&descAlignY=63&descColor=FFFFFF" />
 
-\</div>
+<br/>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=00F5FF&center=true&vCenter=true&width=800&height=55&lines=Generative+AI+%26+Agentic+AI;Python+%7C+FastAPI+%7C+LangChain;Building+Intelligent+Applications;Turning+Ideas+Into+Working+Products;Always+Learning+%7C+Always+Building" alt="Typing SVG" />
 
-\<h2 align="center">⚡ ABOUT ME\</h2>
+<br/>
 
-I'm **Brindha S**, a GenAI Developer and final-year B.Tech Artificial Intelligence and Data Science student.
+<a href="https://github.com/brindhashiva">
+  <img src="https://img.shields.io/badge/GitHub- br indhashiva-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/brindha-shiva/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+</a>
+<a href="https://substack.com/@brindhasivakumar06">
+  <img src="https://img.shields.io/badge/Substack-Read%20My%20Posts-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack"/>
+</a>
 
-I build APIs, automations and LLM applications that help reduce repetitive work and solve real-world problems.
-
-- 🎓 B.Tech AI & Data Science – 2027 Batch
-- 🤖 Exploring Generative AI, RAG and Agentic AI
-- ⚙️ Building backend services and LLM workflows
-- 🔗 Interested in AI agents, MCP and workflow automation
-- 💻 Hands-on experience through five internships
+</div>
 
 ---
 
-\<h2 align="center">🛠️ TECH STACK\</h2>
+<!-- ===================== ABOUT ===================== -->
 
-\<h3 align="center">Languages & Backend\</h3>
+<h2 align="center">⚡ ABOUT ME</h2>
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=python,java,fastapi,html,css,js&theme=dark](https://skillicons.dev/icons?i=python,java,fastapi,html,css,js\&theme=dark)"/>
-\</p>
+<div align="center">
 
-\<p align="center">
-\<img src="[https://img.shields.io/badge/REST%20APIs-00BFFF?style=for-the-badge](https://img.shields.io/badge/REST%20APIs-00BFFF?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/SQL-7B2FFF?style=for-the-badge](https://img.shields.io/badge/SQL-7B2FFF?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Jinja-FFFFFF?style=for-the-badge&logo=jinja&logoColor=black](https://img.shields.io/badge/Jinja-FFFFFF?style=for-the-badge\&logo=jinja\&logoColor=black)"/>
-\</p>
+I'm a developer interested in building practical applications with AI, automation and modern technologies.
 
-\<h3 align="center">LLMs & AI\</h3>
+I enjoy experimenting with new tools, exploring how intelligent systems work, and turning ideas into real projects.
 
-\<p align="center"> \<img src="[https://img.shields.io/badge/LLaMA-7B2FFF?style=for-the-badge](https://img.shields.io/badge/LLaMA-7B2FFF?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/LangChain-00A67E?style=for-the-badge](https://img.shields.io/badge/LangChain-00A67E?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/LangGraph-9D4EDD?style=for-the-badge](https://img.shields.io/badge/LangGraph-9D4EDD?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/RAG-00BFFF?style=for-the-badge](https://img.shields.io/badge/RAG-00BFFF?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/MCP-7B2FFF?style=for-the-badge](https://img.shields.io/badge/MCP-7B2FFF?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/NLP-00BFFF?style=for-the-badge](https://img.shields.io/badge/NLP-00BFFF?style=for-the-badge)"/> \</p>
+**Explore my repositories to see what I'm building.**
 
-\<h3 align="center">Automation, Data & Tools\</h3>
-
-\<p align="center"> \<img src="[https://skillicons.dev/icons?i=react,mongodb,git,github,azure&theme=dark](https://skillicons.dev/icons?i=react,mongodb,git,github,azure\&theme=dark)"/> \</p>
-
-\<p align="center"> \<img src="[https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge](https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Power%20Apps-742774?style=for-the-badge](https://img.shields.io/badge/Power%20Apps-742774?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge\&logo=duckdb\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge\&logo=selenium\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Blender-EA7600?style=for-the-badge&logo=blender&logoColor=white](https://img.shields.io/badge/Blender-EA7600?style=for-the-badge\&logo=blender\&logoColor=white)"/> \</p>
+</div>
 
 ---
 
-\<h2 align="center">🚀 FEATURED PROJECTS\</h2>
+<!-- ===================== TECH STACK ===================== -->
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<h2 align="center">🧰 TECHNOLOGY UNIVERSE</h2>
 
-### 🧠 NEET Diagram Intelligence Agent
+<h3 align="center">Languages & Web Development</h3>
 
-AI web platform that analyzes uploaded Biology and Physics diagrams using Gemini.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react&theme=dark" />
+</p>
 
-- Generates 30 practice questions
-- Creates flashcards and revision notes
-- PDF export
-- Dashboard and analysis history
+<h3 align="center">AI, LLMs & Agentic Workflows</h3>
 
-**Tech:** Google Gemini API, LLM Workflows, Web App
+<p align="center">
+  <img src="https://img.shields.io/badge/Generative%20AI-7B2FFF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangChain-1C9B70?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangGraph-6C3FC5?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MCP-00A6D6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLaMA-0467DF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+</p>
 
-[View Repository](https://github.com/brindhashiva/neet-diagram-ai)
+<h3 align="center">Backend, Databases & Tools</h3>
 
-\</td> \<td width="50%" valign="top">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,mysql,postgres,mongodb,git,github,azure&theme=dark" />
+</p>
 
-### ⚙️ Codebase Migration Agent
+<p align="center">
+  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black" />
+  <img src="https://img.shields.io/badge/TinyDB-4B8BBE?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Blender-EA7600?style=for-the-badge&logo=blender&logoColor=white" />
+</p>
 
-An agent that migrates Python repositories between library versions.
+---
 
-- Pydantic v1 to v2 migration
+<!-- ===================== PROJECTS ===================== -->
+
+<h2 align="center">🚀 PROJECT SHOWCASE</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🧠 NEET Diagram Intelligence Agent</h3>
+
+<p align="center">
+An AI-powered learning platform that analyzes Biology and Physics diagrams.
+</p>
+
+- AI diagram analysis
+- Practice question generation
+- Flashcards and revision notes
+- PDF export and learning dashboard
+
+<p align="center">
+<a href="https://github.com/brindhashiva/neet-diagram-ai">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">⚙️ Codebase Migration Agent</h3>
+
+<p align="center">
+An AI-assisted approach to modernizing Python codebases.
+</p>
+
+- Pydantic v1 to v2 migration concept
 - Automated code transformations
-- LangGraph workflow
-- Docker-sandboxed tests
-- Git checkpoints and rollback
+- Agent workflow orchestration
+- Testing and rollback approach
 
-**Tech:** Python, FastAPI, LangGraph, Docker
+<p align="center">
+<span>Repository link to be added</span>
+</p>
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+</td>
+</tr>
 
-### 🔎 Code Vectra
+<tr>
+<td width="50%" valign="top">
 
-A local code search engine similar to grep.app.
+<h3 align="center">🔎 Code Vectra</h3>
 
-- Regex-based search
-- File-type filters
-- File viewer
-- Click-to-copy code lines
-- Configurable search directory
+<p align="center">
+A local code search engine inspired by grep.app.
+</p>
 
-**Tech:** Python, Web UI, Regex
+- Regex-based code search
+- File type filtering
+- Code viewer and syntax highlighting
+- Copy and download functionality
 
-[View Repository](https://github.com/brindhashiva/code-vectra)
+<p align="center">
+<a href="https://github.com/brindhashiva/code-vectra">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-9D4EDD?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
 
-\</td> \<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### 📊 Sales Data Analysis Dashboard
+<h3 align="center">📊 Sales Data Analysis Dashboard</h3>
 
-A dashboard project for sales data analysis and visualization.
+<p align="center">
+A dashboard for exploring sales data and visualizing business insights.
+</p>
 
-**Tech:** JavaScript, Power BI, SQL and Excel
+- Sales data analysis
+- Interactive visualizations
+- SQL and Excel data handling
+- Power BI dashboard
 
-[View Repository](https://github.com/brindhashiva/Sales-Data-Analysis-Dashboard)
+<p align="center">
+<a href="https://github.com/brindhashiva/Sales-Data-Analysis-Dashboard">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C896?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
-
-
----
-
-\<h2 align="center">💼 INTERNSHIP EXPERIENCE\</h2>
-
-| Organization                    | Role                           |
-| ------------------------------- | ------------------------------ |
-| Kactii                          | Gen AI Intern                  |
-| Honeyshell Technology Solutions | AI Intern                      |
-| NETIX.AI                        | Application Development Intern |
-| Appin Technology                | Full Stack Java Intern         |
-| ELGI Equipment Ltd              | Application Development Intern |
-
----
-
-\<h2 align="center">🏆 ACHIEVEMENTS\</h2>
-
-- 🥇 Gold Medal – 8th Tiruppur District Karate Championship (2024)
-- 🌍 Created 54 educational questions for rural school students through #OneHourToEmpower
-- 🎯 Conducted career guidance and AI tools sessions for students
-- 🎓 Participant – Infosys Foundation I Am Future Ready, Hyderabad
+</td>
+</tr>
+</table>
 
 ---
 
-\<h2 align="center">📜 CERTIFICATIONS\</h2>
+<!-- ===================== GITHUB ANALYTICS ===================== -->
 
-- AI and ML Engineer – PMKVY
-- Introduction to Generative AI – Google Cloud
-- Job Roles in the Cloud – AWS
-- Prompt Engineering – AWS
-- Data Analytics Job Simulation – Deloitte (Forage)
-- 30 Days Python Programming – Code Core Global
-- Data Science with Power BI – Novi Tech R&D
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
 
----
+<div align="center">
 
-\<h2 align="center">🎓 EDUCATION\</h2>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=brindhashiva&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050014&title_color=00F5FF&icon_color=9D4EDD&text_color=FFFFFF" />
 
-**B.Tech – Artificial Intelligence and Data Science**
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brindhashiva&layout=compact&theme=tokyonight&hide_border=true&bg_color=050014&title_color=00F5FF&text_color=FFFFFF" />
 
-Jansons Institute of Technology, Coimbatore
+<br/><br/>
 
-2023–2027 · CGPA: 8.4
+<img width="75%" src="https://streak-stats.demolab.com?user=brindhashiva&theme=tokyonight&hide_border=true&background=050014&ring=9D4EDD&fire=00F5FF&currStreakLabel=00F5FF" />
+
+</div>
 
 ---
 
-\<h2 align="center">📊 GITHUB ANALYTICS\</h2>
+<!-- ===================== CONTRIBUTION SNAKE ===================== -->
 
-\<div align="center">
+<h2 align="center">🐍 CONTRIBUTION ACTIVITY</h2>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=brindhashiva&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090014&title_color=00E5FF&icon_color=9D4EDD](https://github-readme-stats.vercel.app/api?username=brindhashiva\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=090014\&title_color=00E5FF\&icon_color=9D4EDD)"/>
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=brindhashiva&layout=compact&theme=tokyonight&hide_border=true&bg_color=090014&title_color=00E5FF](https://github-readme-stats.vercel.app/api/top-langs/?username=brindhashiva\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=090014\&title_color=00E5FF)"/>
+<img src="https://raw.githubusercontent.com/brindhashiva/brindhashiva/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
 
-\<br/>
-
-\<img width="75%" src="[https://streak-stats.demolab.com?user=brindhashiva&theme=tokyonight&hide_border=true&background=090014&ring=9D4EDD&fire=00E5FF](https://streak-stats.demolab.com?user=brindhashiva\&theme=tokyonight\&hide_border=true\&background=090014\&ring=9D4EDD\&fire=00E5FF)"/>
-
-\</div>
+</div>
 
 ---
 
-\<h2 align="center">🌐 CONNECT WITH ME\</h2>
+<!-- ===================== CONNECT ===================== -->
 
-\<div align="center">
+<h2 align="center">🌐 FIND ME AROUND THE WEB</h2>
 
-\<a href="[https://github.com/brindhashiva](https://github.com/brindhashiva)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)"/>
-\</a>
-\<a href="[https://linkedin.com/in/brindha-shiva](https://linkedin.com/in/brindha-shiva)">
-\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin)"/>
-\</a>
-\<a href="[https://brindhashiva.github.io](https://brindhashiva.github.io)">
-\<img src="[https://img.shields.io/badge/Portfolio-7B2FFF?style=for-the-badge&logo=googlechrome](https://img.shields.io/badge/Portfolio-7B2FFF?style=for-the-badge\&logo=googlechrome)"/>
-\</a>
+<div align="center">
 
-\</div>
+<a href="https://github.com/brindhashiva">
+  <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Code-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.linkedin.com/in/brindha-shiva/">
+  <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="https://substack.com/@brindhasivakumar06">
+  <img src="https://img.shields.io/badge/Substack-Read%20My%20Writing-FF6719?style=for-the-badge&logo=substack" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=brindhashiva&style=for-the-badge&color=blueviolet" alt="Profile views" />
+
+</div>
 
 ---
 
-\<div align="center">
+<!-- ===================== FOOTER ===================== -->
 
-### 💜 Build. Automate. Innovate.
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:180B38,100:001F3F&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:090014,50:180B38,100:001F3F\&height=110\&section=footer)" width="100%"/>
+### ✨ BUILD • EXPERIMENT • INNOVATE
 
-\</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050014,50:180B38,100:001F3F&height=130&section=footer&animation=fadeIn" />
+
+</div>
